@@ -98,6 +98,11 @@ fun Activity.showAbout(): Dialog {
     }
     about.addView(credits, Ui.lp().apply { topMargin = a.dp(12) })
 
+    val upd = Ui.button(a, "Verificar atualização", 17f, selected = false) {
+        AppUpdater.checkAndPrompt(a, "tela", "Tela", BuildConfig.VERSION_NAME)
+    }.apply { gravity = Gravity.CENTER; tag = "aboutUpdate" }
+    about.addView(upd, Ui.lp().apply { topMargin = a.dp(12) })
+
     panel.addView(scroll, Ui.lp())
     val ok = Ui.button(a, "OK", 19f, selected = true) { d.dismiss() }.apply { gravity = Gravity.CENTER; tag = "aboutOk" }
     panel.addView(ok, Ui.lp().apply { topMargin = a.dp(14) })

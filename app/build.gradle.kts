@@ -18,8 +18,8 @@ android {
         applicationId = "app.tela.player"
         minSdk = 23
         targetSdk = 36
-        versionCode = 18
-        versionName = "1.4.5"
+        versionCode = 19
+        versionName = "1.4.6"
         resourceConfigurations += listOf("pt-rBR", "pt")
     }
 
