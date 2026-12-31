@@ -83,7 +83,6 @@ class MainActivity : BaseActivity() {
         if (savedInstanceState == null) handleOpenFile(intent)
     }
 
-    override fun onResume() { super.onResume(); if (Repo.loaded && Prefs.showYouTube) Yt.refresh() }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
@@ -225,6 +224,29 @@ class MainActivity : BaseActivity() {
         b.setPadding(dp(if (compact) 12 else 12), dp(6), dp(if (compact) 12 else 13), dp(6))
     }
 
+    private var bell: BellButton? = null
+
+    /** Sininho de novidades no topo da tela principal. */
+    private fun newsBell(): BellButton = NewsBell.createButton(
+        this, "tela", "Tela", BuildConfig.VERSION_NAME,
+        {
+            NewsBell.Style(
+                surface = Pal.surface, text = Pal.text, textDim = Pal.textDim, accent = Pal.accent,
+                onAccent = Pal.onAccent, button = Pal.surface2, border = Pal.border,
+                badge = if (Pal.hc) 0xFFFFD600.toInt() else 0xFFE53935.toInt(),
+            )
+        },
+    ) { }.also { bell = it }
+
+    override fun onResume() {
+        super.onResume()
+        if (Repo.loaded && Prefs.showYouTube) Yt.refresh()
+        bell?.let { b ->
+            NewsBell.refreshBadge(b, this, BuildConfig.VERSION_NAME)
+            NewsBell.refreshIfDue(this, "tela") { NewsBell.refreshBadge(b, this, BuildConfig.VERSION_NAME) }
+        }
+    }
+
     private fun buildUi() {
         val tv = Ui.isTv(this)
         val land = resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
@@ -297,7 +319,8 @@ class MainActivity : BaseActivity() {
             val top = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
             top.addView(brand)
             top.addView(searchBox, Ui.lp(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-            top.addView(bGuide, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(12) })
+            top.addView(newsBell(), Ui.lp(dp(46), dp(48)).apply { marginStart = dp(12) })
+            top.addView(bGuide, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(8) })
             top.addView(bLists, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(10) })
             top.addView(bSet, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(10) })
             root.addView(top, Ui.lp())
@@ -306,6 +329,7 @@ class MainActivity : BaseActivity() {
             brand.isSingleLine = true
             top.addView(brand, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT))
             top.addView(View(this), Ui.lp(0, 1, 1f))
+            top.addView(newsBell(), Ui.lp(dp(44), dp(48)).apply { marginEnd = dp(4) })
             top.addView(bGuide, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT))
             top.addView(bLists, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(8) })
             top.addView(bSet, Ui.lp(ViewGroup.LayoutParams.WRAP_CONTENT).apply { marginStart = dp(8) })
@@ -313,7 +337,7 @@ class MainActivity : BaseActivity() {
             // If the labeled buttons don't fit next to the brand (big Aa text, narrow phone), fall back to icons only.
             if (!compact) top.post {
                 val u = View.MeasureSpec.makeMeasureSpec(0, View.MeasureSpec.UNSPECIFIED)
-                val need = listOf(brand, bGuide, bLists, bSet).sumOf { it.measure(u, u); it.measuredWidth } + dp(16)
+                val need = listOf(brand, bGuide, bLists, bSet).sumOf { it.measure(u, u); it.measuredWidth } + dp(16) + dp(48)
                 if (need > top.width) {
                     setTopLabel(bGuide, "Guia", "▦", true); setTopLabel(bLists, "Listas", "☰", true); setTopLabel(bSet, "Ajustes", "⚙", true)
                 }
