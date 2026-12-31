@@ -1,0 +1,93 @@
+#EXTM3U
+# Tela 1.1 - canais abertos, gratuitos e oficiais (verificados em 15/11/2026 com tools/verify_streams.py).
+# Fonte oficial de cada endereço (página ao vivo / player oficial da emissora):
+#  TV Brasil, Canal Gov, rádios EBC ......... aovivo.ebc.com.br
+#  TV Cultura, Cultura FM .................. cultura.uol.com.br/aovivo
+#  TV Aldeia (AC) .......................... www.tvaldeia.com (player oficial samcast)
+#  TV Câmara, Rádio Câmara ................. www.camara.leg.br/tv , /radio
+#  TV Alese (SE) ........................... al.se.leg.br
+#  TV ALMT (MT) ............................ www.al.mt.gov.br (owncast.al.mt.gov.br)
+#  TV Evangelizar .......................... tvevangelizar.com.br/tv-ao-vivo
+#  TV Pai Eterno ........................... www.paieterno.com.br
+#  DW English .............................. www.dw.com/en/live-tv/channel-english
+#  RTP Internacional, RTP África, RTP3, Antena 1, Antena 2 .. www.rtp.pt/play/direto/...
+#  Rádio Senado ............................ www12.senado.leg.br/radio
+#  BandNews FM São Paulo ................... www.bandnewsfm.com.br (player oficial)
+#  --- 1.2 (verificados em 22/11/2026 com tools/verify_streams.py) ---
+#  TVE RS .................................. tve.com.br/inicial (player streaming.procergs.com.br/tve/)
+#  Canal Educação .......................... canaleducacao.ebc.com.br/ao-vivo
+#  Canal Rural ............................. canalrural.com.br/ao-vivo/
+#  TV Novo Tempo ........................... ntplay.com/pt/aovivo · novotempo.com
+#  RTP1, RTP Açores, RTP Madeira ........... www.rtp.pt/play/direto/<canal>
+#EXTINF:-1 tvg-id="TVBrasil.br" tvg-name="TV Brasil" group-title="Públicas",TV Brasil
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="CanalGov.br" tvg-name="Canal Gov" group-title="Públicas",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-name="TV Aldeia (Acre)" group-title="Públicas",TV Aldeia (Acre)
+https://Stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
+#EXTINF:-1 tvg-id="TVERS.br" tvg-name="TVE RS" group-title="Públicas",TVE RS
+https://streaming.procergs.com.br/tve/stve/playlist.m3u8
+#EXTINF:-1 tvg-id="TVCultura.br" tvg-name="TV Cultura" group-title="Educativas",TV Cultura
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+#EXTINF:-1 tvg-name="Canal Educação" group-title="Educativas",Canal Educação
+https://canaleducacao-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="TVCamara.br" tvg-name="TV Câmara" group-title="Legislativas",TV Câmara
+https://stream3.camara.leg.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-name="TV Alese (Sergipe)" group-title="Legislativas",TV Alese (Sergipe)
+https://tvalese.al.se.leg.br/hls/tvalese/index.m3u8
+#EXTINF:-1 tvg-name="TV ALMT (Mato Grosso)" group-title="Legislativas",TV ALMT (Mato Grosso)
+https://owncast.al.mt.gov.br/hls/stream.m3u8
+#EXTINF:-1 tvg-name="TV Evangelizar" group-title="Religiosas",TV Evangelizar
+https://df1.cdnsimba.com.br/bpk-tv/Df1_TVEVCTB2_HLS/hls/master.m3u8
+#EXTINF:-1 tvg-name="TV Pai Eterno" group-title="Religiosas",TV Pai Eterno
+https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Novo Tempo" group-title="Religiosas",TV Novo Tempo
+https://streamtv.novotempo.com/CDN-TV-PT/smil:tvnovotempo.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="RTP3 (notícias, Portugal)" group-title="Notícias",RTP3 (notícias, Portugal)
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/playlist.m3u8?DVR
+#EXTINF:-1 tvg-id="DWEnglish.de" tvg-name="DW English" group-title="Notícias",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-name="Canal Rural" group-title="Notícias",Canal Rural
+https://isaocorp.cloudecast.com/canalrural/index.m3u8
+#EXTINF:-1 tvg-name="RTP Internacional" group-title="Internacionais",RTP Internacional
+https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="RTP África" group-title="Internacionais",RTP África
+https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTP1.pt" tvg-name="RTP1 (Portugal)" group-title="Internacionais",RTP1 (Portugal)
+https://streaming-live.rtp.pt/liverepeater/smil:rtp1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPAcores.pt" tvg-name="RTP Açores" group-title="Internacionais",RTP Açores
+https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="RTPMadeira.pt" tvg-name="RTP Madeira" group-title="Internacionais",RTP Madeira
+https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Câmara" group-title="Rádios",Rádio Câmara
+https://stream3.camara.leg.br/radiocamara1t64
+#EXTINF:-1 tvg-name="Rádio Senado FM" group-title="Rádios",Rádio Senado FM
+https://www12.senado.leg.br/radiosenado/fmaac/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Senado - Canal 2" group-title="Rádios",Rádio Senado - Canal 2
+https://www12.senado.leg.br/radiosenado/canal2aac/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Cultura FM" group-title="Rádios",Rádio Cultura FM
+https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional do Rio de Janeiro" group-title="Rádios",Rádio Nacional do Rio de Janeiro
+https://radionacionalrio-stream.ebc.com.br/ebc/radionacionalriodejaneiro/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional de Brasília" group-title="Rádios",Rádio Nacional de Brasília
+https://radionacionalbrasilia-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional FM Brasília" group-title="Rádios",Rádio Nacional FM Brasília
+https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional São Paulo" group-title="Rádios",Rádio Nacional São Paulo
+https://radionacionalfmsp-stream.ebc.com.br/ebc/radionacionalfmsp/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional São Luís" group-title="Rádios",Rádio Nacional São Luís
+https://radionacionalfmsl-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional da Amazônia" group-title="Rádios",Rádio Nacional da Amazônia
+https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio Nacional do Alto Solimões" group-title="Rádios",Rádio Nacional do Alto Solimões
+https://radionacionalaltosolimoes-stream.ebc.com.br/ebc/radionacionalaltosolimoes/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio MEC AM" group-title="Rádios",Rádio MEC AM
+https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8
+#EXTINF:-1 tvg-name="Rádio MEC FM" group-title="Rádios",Rádio MEC FM
+https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/playlist.m3u8
+#EXTINF:-1 tvg-name="BandNews FM São Paulo" group-title="Rádios",BandNews FM São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.m3u8
+#EXTINF:-1 tvg-name="Antena 1 (RTP, Portugal)" group-title="Rádios",Antena 1 (RTP, Portugal)
+https://streaming-live.rtp.pt/liveradio/antena180a/playlist.m3u8?DVR
+#EXTINF:-1 tvg-name="Antena 2 (RTP, Portugal)" group-title="Rádios",Antena 2 (RTP, Portugal)
+https://streaming-live.rtp.pt/liveradio/antena280a/playlist.m3u8?DVR

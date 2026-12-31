@@ -1,0 +1,194 @@
+#EXTM3U
+# Tela 1.2 — canais OFICIAIS no YouTube (handles conferidos em 22/11/2026: página do canal HTTP 200,
+# nome/descrição do titular e, quando possível, link no site oficial da emissora/liga/federação).
+# O Tela não extrai vídeo: abre o app do YouTube (ou navegador) ou o player oficial de embed.
+# Sites que apontam o canal: redevida.com.br/aovivo -> @tvredevida (que indica @tvredevida.aovivo); a12.com/tv -> TV Aparecida;
+#  tv.cancaonova.com -> @tvcancaonova; jovempan.com.br -> @jovempannews; senado.leg.br/tv -> @tvsenado; novotempo.com -> @novotempo;
+#  redeminas.tv -> @redeminas; canalgolbr.com.br -> @canalgolbrasil. Demais: notes/youtube-esportes.md (22/11/2026).
+# TV Justiça: não há canal oficial verificado (o "Foco na TV Justiça" se diz republicador) -> usamos o canal oficial do STF.
+# "/streams" no fim = canal com várias lives simultâneas (abre a lista de transmissões).
+# 1.2.1: LNF display name LNFTV; + Paolo Zerbi (@paolozerbi1121, paolozerbi.com) e Be.Pi TV (@bepitv_ / bepitv.it; NÃO usar @BEPITV, canal diferente).
+# 1.2.3: + German Football (@germanfootball, DFB; não confundir com @DFB), Metrópoles Esportes (@metropolesesportes / metropoles.com; NÃO usar @metropoles), NicaSports (@NicaSportsTV / nicasports.tv; NÃO usar @nicasports, 404), TVMAX Panamá (@TVMAXPANAMAYT / tvn-2.com; NÃO usar @TVMAX, canal norueguês) e IVC Networks (@IVCNetworks / Ole Communications, Venezuela; NÃO usar @ivc nem @ivcnetwork, canais diferentes).
+# 1.2.7: + Filmes (13 canais OFICIAIS, conferidos em 12/12/2026: página do canal HTTP 200 e nome do titular). "/videos" no fim = canal sob demanda (catálogo de filmes, sem live): o Tela abre direto a aba Vídeos no app do YouTube e não o checa em "Ao vivo agora". Português: NetMovies (@looke, /live + /videos), Filmelier TV BR, Europa Filmes, O2 Play, Swen Filmes, Museu Mazzaropi. Clássicos: SF Studios Classics, Eye Filmmuseum (channel/UCy6sWF4taso5GtrfDGhwpBA), Mosfilm (@Mosfilm_eng), Library of Congress (@loc), BFI (@britishfilminstitute), Korean Film Archive (@KoreanFilm). Deixados de fora: Canal Eba!, Film Plus, Alta Tensão, Cult Cinema Classics (sem titular oficial confirmado).
+# 1.2.8: a pedido do Jairo, + 4 canais de filmes do YouTube (liberados pelo YouTube, sem titular oficial confirmado): Canal Eba! (@CanalEba), Film Plus (@filmplusbr), Alta Tensão (channel/UC8L4Qu7R0S1MHpVWjO6xx9A, usado em vez do handle com acento @AltaTensãoHd) em Filmes (Português), e Cult Cinema Classics (@CultCinemaClassics) em Filmes Clássicos. Todos /videos (sob demanda).
+# 1.3.0: tvg-logo = avatar oficial de cada canal (yt3.googleusercontent.com), obtido e conferido (HTTP 200) por tools/fetch_logos.py em 12/12/2026.
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Lj9O8OlU8uqjU0-5LDVZS85KKhwGEQk1IjvN5u_YXRAwKOd3FA2or8OzyR4lhVZqPNIZDV1DfdI=s240-c-k-c0x00ffffff-no-rj" tvg-name="Rede Vida (ao vivo)" group-title="YouTube",Rede Vida (ao vivo)
+https://www.youtube.com/@tvredevida.aovivo/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/NGqUy8VulNmyLJaFv1O3KkeT_d9iswymNDdwZGlN7vxD_8Ov6wr3pgwrUoAW5Z8C8dfgArvg=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV Aparecida" group-title="YouTube",TV Aparecida
+https://www.youtube.com/@TVAparecida/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/57iHbMmPb0hkCV6EZgkQcrVteNhzLlzgfjwYzs4DQaSkqBKlTsROL5bwEWXUNaKCFMHHlG5P=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV Canção Nova" group-title="YouTube",TV Canção Nova
+https://www.youtube.com/@tvcancaonova/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ceWsIRiUn75sLwoPwHZgsIzwmjBJd_SzaHkyS3h1pXZ3hDQ6orkYvm8UL66yaF7SQdRpGHZGWQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="Jovem Pan News" group-title="YouTube",Jovem Pan News
+https://www.youtube.com/@jovempannews/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/iVAmyh_VO7bzOOiR-kZL_uWLdX1cb5UJ8Pe1l1OCRiIvcT4GaYYg3_lz-fsSEn367kDILwtlig=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV Senado" group-title="YouTube",TV Senado
+https://www.youtube.com/@tvsenado/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/p3_hpDp2rzqyL8_q_KCAEcqkJOdUJX10XD5g3oEoN9Z9ED9dbUS50KQp9p0sJH3jaH4biGWQmKA=s240-c-k-c0x00ffffff-no-rj" tvg-name="STF (sessões ao vivo)" group-title="YouTube",STF (sessões ao vivo)
+https://www.youtube.com/@STF_oficial/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/T5HrAc6yi7Rq863HPNcmpZrV-v2LpUadeDLdJiQ1XRs6q_3gWqDsegZiqNbZsvqo1_aaH-jGE2g=s240-c-k-c0x00ffffff-no-rj" tvg-name="Novo Tempo" group-title="YouTube",Novo Tempo
+https://www.youtube.com/@novotempo/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/cW2vMscjgd-likssTMx95b4OC2b_ZYSEnkVw4FST2hWvgayIa_wzjzfSrzmmYJnhAAbbbqmy=s240-c-k-c0x00ffffff-no-rj" tvg-name="Rede Minas" group-title="YouTube",Rede Minas
+https://www.youtube.com/@redeminas/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mzF9dxkU1hpd_zUYk626Cz_GzyzMUjFjhbVauEiKazpyuOtOx8gRhiiLWpsdeVaD2TTFOBE=s240-c-k-c0x00ffffff-no-rj" tvg-name="Euronews em Português" group-title="YouTube",Euronews em Português
+https://www.youtube.com/@euronewspt/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Zm3t3pgNIYY1HgkWYaWmU3E--oljMiWqX_2Ig4zkxziTkP3VOR9TGUmgJAPu7XrhP06ebxDg=s240-c-k-c0x00ffffff-no-rj" tvg-name="CazéTV" group-title="YouTube · Esportes Brasil",CazéTV
+https://www.youtube.com/@CazeTV/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/dc3tNE8gU99pZ_5gPcl_7U-hKf_Zzguxa4wTSexNKVNAWxli7hblw2BsrdHWASnjXRWciqecfTk=s240-c-k-c0x00ffffff-no-rj" tvg-name="ge tv" group-title="YouTube · Esportes Brasil",ge tv
+https://www.youtube.com/@getv/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VQ2IGEcrhMSpuFb3RFDQOsVV9xI0shwQVorL8VLUGUGaV61Va1UMo4iwFOBVfOsrwTTYET22Hdk=s240-c-k-c0x00ffffff-no-rj" tvg-name="TNT Sports Brasil" group-title="YouTube · Esportes Brasil",TNT Sports Brasil
+https://www.youtube.com/@TNTSportsBR/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/tt9WaJh3uawWJUv4upgjMNJgirABgKgaionIiPMTor-5rL5EnszV6sL8KDLOwXmqUZmKfnlu=s240-c-k-c0x00ffffff-no-rj" tvg-name="N Sports" group-title="YouTube · Esportes Brasil",N Sports
+https://www.youtube.com/@NSports/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/gljY0R_KSQ6j9HLIgFWayZnekdpxPfCH-aKmm_2OFV5nru3CuGMtPTL8cG0qliPcM65gtTPb=s240-c-k-c0x00ffffff-no-rj" tvg-name="SportyNet" group-title="YouTube · Esportes Brasil",SportyNet
+https://www.youtube.com/@SportyNetBrasil/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/oBgJPP0LOnImgTAk6TzhGdb-cENNNjuzdedazT6VGVZtagNc1pTmUZgw82pf_y3s73vCJ4-2Lg=s240-c-k-c0x00ffffff-no-rj" tvg-name="Jovem Pan Esportes" group-title="YouTube · Esportes Brasil",Jovem Pan Esportes
+https://www.youtube.com/@jovempanesportes/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/NtXade9YlBhuNpJu5Tcj-PRXH57GtNbON4e6KgaGhZnuqKPDvrhUGcQl88j7F72BKLAaZ72QEow=s240-c-k-c0x00ffffff-no-rj" tvg-name="Canal GOAT" group-title="YouTube · Esportes Brasil",Canal GOAT
+https://www.youtube.com/@canalgoatbr/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/jH0azzxNbxmjDmzpzqV94Rnq0l3VUzxNinwPx4MqjEOTfkqbiCIxm-M0CQogVux0Z9_QJzy6=s240-c-k-c0x00ffffff-no-rj" tvg-name="Canal Gol Brasil" group-title="YouTube · Esportes Brasil",Canal Gol Brasil
+https://www.youtube.com/@canalgolbrasil/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ivecqYD8VCxv432H9vDhzLPeJgorSXGs7dke0o6ku2PCqyQFQzBZnW4qizS6UFIg7ICej995DQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="Paulistão (FPF)" group-title="YouTube · Esportes Brasil",Paulistão (FPF)
+https://www.youtube.com/@paulistao/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/py2iwuRVjOyUjuPniiW_WvtbevAjDjqF4Qc1FF_Ib4QfXN7Mp27mbqlF46gYBfnK_lmUuNsm=s240-c-k-c0x00ffffff-no-rj" tvg-name="NBB CAIXA" group-title="YouTube · Esportes Brasil",NBB CAIXA
+https://www.youtube.com/@NBBoficial/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mDYiLc4D7ZG_Jw5JE766eR5xbTvlTlNMN2pNi1zMtrR2ADAJsVtAzo8Hz7KJH3OHTpI_oNb2=s240-c-k-c0x00ffffff-no-rj" tvg-name="FPB – Basquete Paulista" group-title="YouTube · Esportes Brasil",FPB – Basquete Paulista
+https://www.youtube.com/@fp_basquetebol/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/nGY2ksHOGlhcgylu9M7NwuiMvH3PVztQgyJ7VmVXIAHH04-DJvrPso4Aer2a-ku2fmNCJksI3Q=s240-c-k-c0x00ffffff-no-rj" tvg-name="NBA Brasil" group-title="YouTube · Esportes Brasil",NBA Brasil
+https://www.youtube.com/@NBABrasil/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/kbzZBdjKKzs_2wX3gZ1FcviR8dOFrcY_yHwpbE786zRIdB4z6xqVnUohsFRZ8o-eaMxElHj_cDY=s240-c-k-c0x00ffffff-no-rj" tvg-name="Vôlei Brasil (CBV)" group-title="YouTube · Esportes Brasil",Vôlei Brasil (CBV)
+https://www.youtube.com/@VoleiBrasil1/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/7LpFfzk_EdeJEOxqpNPRpXTkcmnkIpk6lgDPt2Zo0238OMl37o-2tmS7IkVkO2o3F3wpYuBHdA=s240-c-k-c0x00ffffff-no-rj" tvg-name="Stock Car Pro Series" group-title="YouTube · Esportes Brasil",Stock Car Pro Series
+https://www.youtube.com/@stockcarchannel/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/nniFEZMdLQqboJAHQVuGA38JbJKN8CArNOKU7pbKZR5OUKXMJqR0SBoTHm4UoOifPxLMl9Iag20=s240-c-k-c0x00ffffff-no-rj" tvg-name="Esporte na Band" group-title="YouTube · Esportes Brasil",Esporte na Band
+https://www.youtube.com/@EsportenaBand/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/5vxcNDHEf5r6neNsOZ71qYsleG0KEU2ExZeuPR0EaqW1oGNXVOLlSwe60FB3tdBcxL-lZ9MvXw=s240-c-k-c0x00ffffff-no-rj" tvg-name="LNFTV (Liga Nacional de Futsal)" group-title="YouTube · Esportes Brasil",LNFTV (Liga Nacional de Futsal)
+https://www.youtube.com/@LNFoficial/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_m-7eYNX-whZtQVEWM_lG4FFVQv8QP5mRZv-l_h8XE9EOg=s240-c-k-c0x00ffffff-no-rj" tvg-name="CBFS TV (futsal)" group-title="YouTube · Esportes Brasil",CBFS TV (futsal)
+https://www.youtube.com/@CBFSTV/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Y5NVpj0WxtVeH2tZilOkNgUvd6y5b416X8TOm_9U86eGgrj7l82AwnhEqoLXoX5CP6_FxgLYkg=s240-c-k-c0x00ffffff-no-rj" tvg-name="CBSB TV (beach soccer)" group-title="YouTube · Esportes Brasil",CBSB TV (beach soccer)
+https://www.youtube.com/@CBSBTV/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/v8aQZpnGvmyJESJlihwnHykFcQhUw4iXxFC9-DKmjqvP2KzLcUgGvXHnRB0YV47DoAJemkhQsQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="Metrópoles Esportes" group-title="YouTube · Esportes Brasil",Metrópoles Esportes
+https://www.youtube.com/@metropolesesportes/streams
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hCcKulcpA9k6d9yFEApJYF2SQVZFoY193tvxpmH8_jE3OiKS2gLPktVsjgt12tM_C_A3P9JP6A=s240-c-k-c0x00ffffff-no-rj" tvg-name="Cariocão TV (FERJ)" group-title="YouTube · Federações",Cariocão TV (FERJ)
+https://www.youtube.com/@cariocao/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/98IhM6JAn1c0LZPpbO3SOLFYJssjFsVsmgn49wqcE5GiH3VZHyK-ogpn0fjrm26Bu8JRf0toNKA=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV FERJ" group-title="YouTube · Federações",TV FERJ
+https://www.youtube.com/@TV_FERJ/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/2dZ-OxwqtnfqdCbWYIA8baRqouX0fMsQCeUX8gKn435gDEXIcqKdQUtFTYOKrdRoFJI1oKEVqw=s240-c-k-c0x00ffffff-no-rj" tvg-name="FMF – Minas Gerais" group-title="YouTube · Federações",FMF – Minas Gerais
+https://www.youtube.com/@canalfmf/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/-O_8Jjwqc_CIhHPVBsj_YWri7OcUp-ysj6L45_pvoxfI8wF4Wdw8VzaNDxN9HjFBaJIDdsjpOfw=s240-c-k-c0x00ffffff-no-rj" tvg-name="FGF – Rio Grande do Sul" group-title="YouTube · Federações",FGF – Rio Grande do Sul
+https://www.youtube.com/@FGFTV/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hXpBuYOLvRSQJdFj6eelDogZK5qtZbQTyrq6SZo9Y9sO6ypbO99zILBwmdACmF_2DriKv6ne=s240-c-k-c0x00ffffff-no-rj" tvg-name="FPF – Paraná" group-title="YouTube · Federações",FPF – Paraná
+https://www.youtube.com/@federacaopr/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/tI469tfDrLVehpX5ZJZvPkq91lmo415oCPS-PcDvQtCa6uWEwQHGhwNDFHPTc6QfJaaajdgVBRg=s240-c-k-c0x00ffffff-no-rj" tvg-name="FCF – Santa Catarina" group-title="YouTube · Federações",FCF – Santa Catarina
+https://www.youtube.com/@fcf_futebol/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/1u-YRllS_pVvJ_b6f7bO9O_WCbcZqSepns6EKGj_q-3HrIFCd0ob5sJl46vhJehtKsA_6_WnRg=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV FPF – Pernambuco" group-title="YouTube · Federações",TV FPF – Pernambuco
+https://www.youtube.com/@TVFPFPE/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/UbPMN63j1Nvynm9CmX9tfpae9tAv8A7jJntp2BYWmuDYHgYEXIxTaMgyKut3fmNUVXgGP4v2kA=s240-c-k-c0x00ffffff-no-rj" tvg-name="FCF – Ceará" group-title="YouTube · Federações",FCF – Ceará
+https://www.youtube.com/@FCFfutebol/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/CygpJ5WvMCLVBoqKhtPIvhIWwOO1TzIsOLJKOhRLeC_no_RdU2m0TfoQ0wNBAN5fojR9T2Ky=s240-c-k-c0x00ffffff-no-rj" tvg-name="FGF – Goiás" group-title="YouTube · Federações",FGF – Goiás
+https://www.youtube.com/@fgftvgo/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Xj0CYLCBAVVvca3N5UnQNMwoMmls-UXHGLRwlGhRODuGY7FZ2_e8xHjzpj-GhTKkMCQfssiruw=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV FAF – Amazonas" group-title="YouTube · Federações",TV FAF – Amazonas
+https://www.youtube.com/@TVFAFAM/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hC9nrhpHYcimfckQbc-UpmDlBNakZ_YBtOWiewI7Q4wNyv81Kz497Q9ZlU4BTqmfwAicq1ruUQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="FPF – Pará" group-title="YouTube · Federações",FPF – Pará
+https://www.youtube.com/@FPFTVPA/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/mS6heCTXHEKPk7pcXZSP8sMGjBbxQg_Gizq1P4ACwXZenh9Q5R3BnbCmruRdQvDAkwc94pfmCA=s240-c-k-c0x00ffffff-no-rj" tvg-name="FFAC TV – Acre" group-title="YouTube · Federações",FFAC TV – Acre
+https://www.youtube.com/@ffactvacre/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mEw49tBGrDbLQm2VZpMfj_pw3Anwg6Eg2TSjOTQOWtcw=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV FMF – Maranhão" group-title="YouTube · Federações",TV FMF – Maranhão
+https://www.youtube.com/@TVFMF/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/-rPal30KQ7dPSkm3M9T7NBjnVe4nCwCCBfa4WuUSdPEG5JSeKEtkiMU2i8X6VK87OJK9-lG_TB4=s240-c-k-c0x00ffffff-no-rj" tvg-name="FMF TV – Mato Grosso" group-title="YouTube · Federações",FMF TV – Mato Grosso
+https://www.youtube.com/@FMFTVOFICIAL/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/4UWunHlGTFzV7WCohSF4f_7xXS_1y09WpTK73sSC-lKFZAHCOuvv4CQqNZz97kV39FhYM6Os=s240-c-k-c0x00ffffff-no-rj" tvg-name="FMF TV 1 – Mato Grosso" group-title="YouTube · Federações",FMF TV 1 – Mato Grosso
+https://www.youtube.com/@fmftvmt/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/9HsORomyT4CVqQMdxumyQH2XIwM3jymZW1FUU4gtnCjxsfKV9os12piazFFqiwFP29CCJrBp=s240-c-k-c0x00ffffff-no-rj" tvg-name="FFMS – Mato Grosso do Sul" group-title="YouTube · Federações",FFMS – Mato Grosso do Sul
+https://www.youtube.com/@FederacaoMS/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/zLRU9FUZjYy7BH01or5J5Avc1BJwvNkGtRS_w1inDE2_GBTDt-LjU2NQcoVBiY4MxkS1SksKOBU=s240-c-k-c0x00ffffff-no-rj" tvg-name="TV FNF – Rio Grande do Norte" group-title="YouTube · Federações",TV FNF – Rio Grande do Norte
+https://www.youtube.com/@TVFNF/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/lb0q5M7j-46PX-3wFK_CBloy5zqop6ExdBhCsqhGoAnRcJB0zJzwN2grACpyxJYOw5ITrtus3w=s240-c-k-c0x00ffffff-no-rj" tvg-name="FTV FFER – Rondônia" group-title="YouTube · Federações",FTV FFER – Rondônia
+https://www.youtube.com/@FTVFFER/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/T74pn2LX6zWYEj3Je38BV5G489GlN2ezXeFQQ05XOFDQypQ0HZXFGpGyai82j_ZdNPZBklI2=s240-c-k-c0x00ffffff-no-rj" tvg-name="LND – Serie D (Itália)" group-title="YouTube · Esportes Mundo",LND – Serie D (Itália)
+https://www.youtube.com/@legadilettanti/streams
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nueZvF4Uc_XnQ1JAiMZlaZ_-jCsi8yKiz1YMKAbnPoGA=s240-c-k-c0x00ffffff-no-rj" tvg-name="Piacenza Calcio" group-title="YouTube · Esportes Mundo",Piacenza Calcio
+https://www.youtube.com/@PiacenzaCalcio/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/sIGu46bFn1H4RtlVzvsMT5V_2o42Sif9D4WecoQonmRBpU8RpI7V0ujjRKFLmrfgw8KOsf7K8bE=s240-c-k-c0x00ffffff-no-rj" tvg-name="Gela Calcio" group-title="YouTube · Esportes Mundo",Gela Calcio
+https://www.youtube.com/@GelaCalcio/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k3newccVtPZd1Jkjm0oPbQg-mrbdsUsiUdmSeQFpdq=s240-c-k-c0x00ffffff-no-rj" tvg-name="Sanremese Calcio" group-title="YouTube · Esportes Mundo",Sanremese Calcio
+https://www.youtube.com/@sanremesecalcio933/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/6fJFk1ck9KisFGVfZfCaO46dMiZNcdH1G8mfsfCq-hR852wlCgPRRrPb-G5xiCDr0QXTq2SkYQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="Imperia Nerazzurra" group-title="YouTube · Esportes Mundo",Imperia Nerazzurra
+https://www.youtube.com/@ImperiaNerazzurra/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/QwYvMq7cs2buqAHQkdxwJh8qb_OooBZFFHZMocC-5_8H23B_L71aC4xgXA6Npjgn6FuVSLViM6U=s240-c-k-c0x00ffffff-no-rj" tvg-name="Derthona FBC 1908" group-title="YouTube · Esportes Mundo",Derthona FBC 1908
+https://www.youtube.com/@DerthonaFbc1908/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/B9CBifcI-GIk_HYkB13IpKA7IVQMg81DyFEnKZ-sx_lP3qVxneXzjuRvtPIXWWbD6bK0amAf=s240-c-k-c0x00ffffff-no-rj" tvg-name="Armenian Premier League" group-title="YouTube · Esportes Mundo",Armenian Premier League
+https://www.youtube.com/@Armenian_PL/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Z53K0n3afhbSIEsJLSvW9N5XAHBU1T2YB-bbrcL4dduDRMJRvBNu-QaxNqhD1YQZC96I-q9RrQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="FFA TV (Armênia)" group-title="YouTube · Esportes Mundo",FFA TV (Armênia)
+https://www.youtube.com/@FFArmOfficial/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/-p1zx0BhDimcGO4Y_4ZWWeuZq8nV8O9bFDbQFzqKTKvUw7QSOHjw8o1z-72nFaw-JcFcCpsUkA=s240-c-k-c0x00ffffff-no-rj" tvg-name="Indian Super League" group-title="YouTube · Esportes Mundo",Indian Super League
+https://www.youtube.com/@IndianSuperLeague/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/b8R8OTd9tarIkdoo88cx9PgcqqeWdOVTF1EyiCnaR9DqDwYORg-va2HSFgv94t9PFR0U2-L0D5k=s240-c-k-c0x00ffffff-no-rj" tvg-name="AIFF – Indian Football" group-title="YouTube · Esportes Mundo",AIFF – Indian Football
+https://www.youtube.com/@IndianFootball/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/7TbsTFy_XbuBN4rDCJdf2JTcc0Q6p9_ufzhxVoRFdchEerFwt2qPvOa4bwvdtmRU3FsPN337-To=s240-c-k-c0x00ffffff-no-rj" tvg-name="Liga FUTVE (Venezuela)" group-title="YouTube · Esportes Mundo",Liga FUTVE (Venezuela)
+https://www.youtube.com/@ligafutve/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/DjjxvA02GWDZO5FCf5GfBTQGms8tBk392ozbjBEypRsL6UK64Iwx67DFJXz-B7Loja7XtNF_vX8=s240-c-k-c0x00ffffff-no-rj" tvg-name="IVC Networks (Venezuela)" group-title="YouTube · Esportes Mundo",IVC Networks (Venezuela)
+https://www.youtube.com/@IVCNetworks/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/3lIRToH_CwzvSygshw2JpZiTMcWgOkTvTEr-ExbfMq1g1BMjEv-nTwfd2x2IgF-KzVuurQgoKg=s240-c-k-c0x00ffffff-no-rj" tvg-name="German Football (DFB)" group-title="YouTube · Esportes Mundo",German Football (DFB)
+https://www.youtube.com/@germanfootball/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Wid8TfQFLmEwG9OXnlCPIJ-z7OUX2Zr_Csi7u3fQILelcxxpDp4SefIaFaHXpDM2HS-QvBvt=s240-c-k-c0x00ffffff-no-rj" tvg-name="NicaSports (Nicarágua)" group-title="YouTube · Esportes Mundo",NicaSports (Nicarágua)
+https://www.youtube.com/@NicaSportsTV/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nMYmQJ9JmciLSbcqZlT7Te6oJTL1os-mgOSuVEf75896o=s240-c-k-c0x00ffffff-no-rj" tvg-name="TVMAX Panamá (TVN)" group-title="YouTube · Esportes Mundo",TVMAX Panamá (TVN)
+https://www.youtube.com/@TVMAXPANAMAYT/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kucZ4veJuBtuuBkvaDm-fkePun3sXbk3Qn3Q3scOxEnw=s240-c-k-c0x00ffffff-no-rj" tvg-name="Paolo Zerbi (Lombardia – Eccellenza/Promozione)" group-title="YouTube · Esportes Mundo",Paolo Zerbi (Lombardia – Eccellenza/Promozione)
+https://www.youtube.com/@paolozerbi1121/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/hmqWLUwpAqACEgqxtrvtFdvX_dZD62RO9TSG3WLfvCR4s2k2JRakMPlvQSSn4hmR1uludMdNqKE=s240-c-k-c0x00ffffff-no-rj" tvg-name="Be.Pi TV (Serie D / Eccellenza / Serie B Femminile)" group-title="YouTube · Esportes Mundo",Be.Pi TV (Serie D / Eccellenza / Serie B Femminile)
+https://www.youtube.com/@bepitv_/streams
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/tDiBr8eWyxZJPTMgOWukNiUCwilwP5gJtnE6qcR_0DeNygwXv1SlKZCrp_Mg_f9pkw5PMTUbqw=s240-c-k-c0x00ffffff-no-rj" tvg-name="Canal 11 (FPF Portugal)" group-title="YouTube · Esportes Mundo",Canal 11 (FPF Portugal)
+https://www.youtube.com/@Canal11Oficial/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/J09pwEf655991JjUDUvEqBb24t5oYoLeihQ0FL9AP06KEo-w58J8v8AgxiCVIky_I5J4Ly19=s240-c-k-c0x00ffffff-no-rj" tvg-name="FIBA Basketball" group-title="YouTube · Esportes Mundo",FIBA Basketball
+https://www.youtube.com/@FIBA/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/EyrUl_ojXxxo5NrH_7UGPeN3QxeFhb-FMxNzy_xA4E3kUz986SJiZXE_AiaBsj41wegZS4Bh=s240-c-k-c0x00ffffff-no-rj" tvg-name="Volleyball World" group-title="YouTube · Esportes Mundo",Volleyball World
+https://www.youtube.com/@volleyballworld/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/K6JQnHbZbkm7mFFfdZLjz2V4spDXDqBdbH2dMOyZhgzgwsOjHxuW4fhnQkytx-izYIstoYxn=s240-c-k-c0x00ffffff-no-rj" tvg-name="ATP Challenger" group-title="YouTube · Esportes Mundo",ATP Challenger
+https://www.youtube.com/@ATPChallenger/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/VBcYylKO80o8Ozvy7tG_QOFxXyEJE_Hji9O9wv4hDn7V2eOkmUMqMXkDp5XjERCJKXBmcApj9Q=s240-c-k-c0x00ffffff-no-rj" tvg-name="WTA" group-title="YouTube · Esportes Mundo",WTA
+https://www.youtube.com/@WTA/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/25UH_Y6LCjT3oBBly2H9Wc-_j4ZYheaqP4enl2OKodnRiT8qyJ0xnCbFZTxupGMXk5LmaK1B9A=s240-c-k-c0x00ffffff-no-rj" tvg-name="World Athletics" group-title="YouTube · Esportes Mundo",World Athletics
+https://www.youtube.com/@WorldAthletics/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/iLWvjwtBpNga5oQopnTzx4ZdHqJe5MhSwH9GLDI3OUviJYcS8Ef9BfUnEP_6oZjLF0s6bJ2ZzQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="World Rugby" group-title="YouTube · Esportes Mundo",World Rugby
+https://www.youtube.com/@WorldRugby/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/YQoVzEJ1DqlXxZO4l5ITeNWJT_6oHJQzzEjEU0YWmusfI-MoB3NfhR-SI3amNo4fxb1x8a9wHw=s240-c-k-c0x00ffffff-no-rj" tvg-name="World Surf League" group-title="YouTube · Esportes Mundo",World Surf League
+https://www.youtube.com/@wsl/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/Ultd_CnCNPnXlLJpObvVpGApR8u096QudGX0_OKLBhSCMZrrQU2P0-O_eWnQDfN5fUj39t2VQlg=s240-c-k-c0x00ffffff-no-rj" tvg-name="MotoGP" group-title="YouTube · Esportes Mundo",MotoGP
+https://www.youtube.com/@motogp/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_k94J7kkxpmlJe3c2iDFJpHk8SAADPpf49cN7XjomXSzEE=s240-c-k-c0x00ffffff-no-rj" tvg-name="Red Bull" group-title="YouTube · Esportes Mundo",Red Bull
+https://www.youtube.com/@redbull/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/1yOMrZ6DpPB4UHfEUUcQ-k0pz4XquH-JLafwy_3kLJpXCEgmf05oGw9uHakg9Fs7V9ufItTN3g=s240-c-k-c0x00ffffff-no-rj" tvg-name="NetMovies (ao vivo 24h)" group-title="YouTube · Filmes (Português)",NetMovies (ao vivo 24h)
+https://www.youtube.com/@looke/live
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/1yOMrZ6DpPB4UHfEUUcQ-k0pz4XquH-JLafwy_3kLJpXCEgmf05oGw9uHakg9Fs7V9ufItTN3g=s240-c-k-c0x00ffffff-no-rj" tvg-name="NetMovies (catálogo de filmes)" group-title="YouTube · Filmes (Português)",NetMovies (catálogo de filmes)
+https://www.youtube.com/@looke/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/_vATl2NPfiD7rocQVCzaUFilT83YPW7-VHASIhs_6yVgY2jlFUmd6j89jARhfbLaKy-JQkuD9g=s240-c-k-c0x00ffffff-no-rj" tvg-name="Filmelier TV BR (filmes)" group-title="YouTube · Filmes (Português)",Filmelier TV BR (filmes)
+https://www.youtube.com/@FilmelierTVBR/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/9zQCc6nt0n0Fg8j3YaZVecnwO83hOMZ4oA4yiccPQ2agYqQgCyj6s-zoeO-5KzxdLISZ1W_V=s240-c-k-c0x00ffffff-no-rj" tvg-name="Europa Filmes" group-title="YouTube · Filmes (Português)",Europa Filmes
+https://www.youtube.com/@europafilmes/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/2SwhHJNzDwVy0Kf2T6hTGsqW1v-24B2J_wWa3T6iFuuftSfM7ixdE4Dsolyalw7ExqwmqD2b=s240-c-k-c0x00ffffff-no-rj" tvg-name="O2 Play" group-title="YouTube · Filmes (Português)",O2 Play
+https://www.youtube.com/@O2PlayFilmes/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/-O26crWsl25nu_Ikwip44j8ZqsDeuNgx2wWwlJ-Q7-xhSCiRPiM_CceYa5sT34g_nE068RngRA=s240-c-k-c0x00ffffff-no-rj" tvg-name="Swen Filmes" group-title="YouTube · Filmes (Português)",Swen Filmes
+https://www.youtube.com/@SwenFilmes/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ax2DvDwKDyIlonmPimybbGxO6qvQ5LEahucmFpqC8Z7sOwNvy4u06PeXVtrVpuUTlbjImMdQUw=s240-c-k-c0x00ffffff-no-rj" tvg-name="Museu Mazzaropi (clássicos de Mazzaropi)" group-title="YouTube · Filmes (Português)",Museu Mazzaropi (clássicos de Mazzaropi)
+https://www.youtube.com/@museumazzaropi/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/6UsK_rLR8HxsbW7idzgMQ81kWtWmhOiXXNep1Uf_jfMdMdXFzsvfqZT69JRvhh7QbZXvaPKUaw=s240-c-k-c0x00ffffff-no-rj" tvg-name="Canal Eba! (filmes dublados e legendados)" group-title="YouTube · Filmes (Português)",Canal Eba! (filmes dublados e legendados)
+https://www.youtube.com/@CanalEba/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/_BU4DMqRmUBwjBkvnj4K_k8cJf_rdrqCYA7Rast-thu9sVXBgrtp5kEvke0_IwQX7EXuurcnJA=s240-c-k-c0x00ffffff-no-rj" tvg-name="Film Plus (filmes dublados)" group-title="YouTube · Filmes (Português)",Film Plus (filmes dublados)
+https://www.youtube.com/@filmplusbr/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/DGA_VsrBRlnxsEOawOS28Z2DErFr5RA1K9WxnNRCPypOi7zXabN5TcSDUbpQEor7iEn5vCnG=s240-c-k-c0x00ffffff-no-rj" tvg-name="Alta Tensão (ação, aventura e terror)" group-title="YouTube · Filmes (Português)",Alta Tensão (ação, aventura e terror)
+https://www.youtube.com/channel/UC8L4Qu7R0S1MHpVWjO6xx9A/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/gnNolWGxhufuaTH2KrWlHjv1xSGidxB-lTN5VQo9PFuGOyWJWwV1UnLRD-NFoqC3OBBH4nkJ4A=s240-c-k-c0x00ffffff-no-rj" tvg-name="SF Studios Classics (mudos suecos 1912–1926)" group-title="YouTube · Filmes Clássicos",SF Studios Classics (mudos suecos 1912–1926)
+https://www.youtube.com/@SFStudiosClassics/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kazVPHBFJSuByfzJFPcCNGZxaftuKQ7OpfonsfJiPAq3o=s240-c-k-c0x00ffffff-no-rj" tvg-name="Eye Filmmuseum (acervo mudo, Holanda)" group-title="YouTube · Filmes Clássicos",Eye Filmmuseum (acervo mudo, Holanda)
+https://www.youtube.com/channel/UCy6sWF4taso5GtrfDGhwpBA/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/sFQAKhVIkDKadTYnCGLtvCy0Zh72j1TvdfPdieydFw3ieCpBj4hwR8cp6myNV1vmCgnWohxgPQ=s240-c-k-c0x00ffffff-no-rj" tvg-name="Mosfilm (clássicos russos e soviéticos)" group-title="YouTube · Filmes Clássicos",Mosfilm (clássicos russos e soviéticos)
+https://www.youtube.com/@Mosfilm_eng/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kOJbHFN3q1yVKn2jGy5hM_Dj4jkq1BibwRl9reUyyDZo4=s240-c-k-c0x00ffffff-no-rj" tvg-name="Library of Congress (clássicos EUA)" group-title="YouTube · Filmes Clássicos",Library of Congress (clássicos EUA)
+https://www.youtube.com/@loc/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/sR4iA5E1w0QjB_N9WIeynH7hGTStl2mgPxkTEVJhGANXr96ZEex02658pMagMRKV6kFG0LLq=s240-c-k-c0x00ffffff-no-rj" tvg-name="BFI (acervo britânico)" group-title="YouTube · Filmes Clássicos",BFI (acervo britânico)
+https://www.youtube.com/@britishfilminstitute/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_ngKclRiL8_hYq7M0Cx8T8pU-_m9aIco2DOghy5t5vo5g=s240-c-k-c0x00ffffff-no-rj" tvg-name="Korean Film Archive (clássicos coreanos)" group-title="YouTube · Filmes Clássicos",Korean Film Archive (clássicos coreanos)
+https://www.youtube.com/@KoreanFilm/videos
+#EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/MiPHwMenbgIuE2ZxWOaordQENHHSJpkLx7nz4NHJFFJT9A9uLuanBZeztgN6zjGplgUY4j571A=s240-c-k-c0x00ffffff-no-rj" tvg-name="Cult Cinema Classics (mudos e clássicos)" group-title="YouTube · Filmes Clássicos",Cult Cinema Classics (mudos e clássicos)
+https://www.youtube.com/@CultCinemaClassics/videos
